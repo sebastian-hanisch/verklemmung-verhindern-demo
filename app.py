@@ -383,6 +383,8 @@ with tab_preis:
     st.dataframe([{"N": str(nn), **{C.VARIANTE_NAMEN[v]: f"{prozent(zellen_preis[v][nn]['verlust'])} · "
                                     f"{zellen_preis[v][nn]['max_flaeche']}" for v in C.PREIS_VARIANTEN}} for nn in C.FLOTTEN],
                  hide_index=True, width="stretch")
+    st.caption("Bei L = s ist die belegte Fläche die Parkfläche. Ihr Höchstwert entsteht gegen Ende, wenn nur noch eine Brücke Container zu "
+               "vergeben hat (dann N − s geparkt); solange alle drei vergeben, parken höchstens N − 3s, bei N ≤ 3s keine.")
     st.caption("Spanne je Zelle (kleinster bis größter Verlust eines Laufs): einzelne Läufe können schneller sein als ohne Grenze.")
     st.dataframe([{"N": str(nn), **{C.VARIANTE_NAMEN[v]: f"{prozent(zellen_preis[v][nn]['verlust_min'])} bis "
                                     f"{prozent(zellen_preis[v][nn]['verlust_max'])}" for v in C.PREIS_VARIANTEN}} for nn in C.FLOTTEN],

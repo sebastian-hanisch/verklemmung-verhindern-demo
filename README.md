@@ -172,7 +172,7 @@ Alle Zeitläufe auf 20-m-Zellen mit den Zufalls-Seeds 1000 bis 1099, wo nichts a
 | Und mit allen Flotten bis 24 (34 Zellen) bzw. 17 (18 Zellen)? | Fensterregel, „nie warten“, L = s, Bereitstellfläche und Reservierung, s = 1 bis 4, N = 1 bis 24 auf 34 Zellen und N = 1 bis 17 auf 18 Zellen (40 m), je 100 Zufalls-Seeds: 82 000 von 82 000 Läufen zu Ende; 0 Stillstände, 0 Kreisfahrten, 0 Abbrüche ohne Befund. Das ist eine Messung, keine Zusage: Die Zusage sagt nicht, dass ein Lauf endet. |
 | Vorbeifahren ohne Fenster | 2 227 von 2 800 Läufen ohne Ende, alle als ausweglose Kreisfahrt, kein Stillstand, kein Abbruch. |
 | N ≥ Z im Zeitlauf (40 m: Z = 18, Fensterregel, 2 Plätze) | Stillstände bei N = 17 / 18 / 21 / 24: 0 / 0 / 97 / 100 von 100, alle mit 18 von 18 Zellen belegt. N ≥ Z heißt nicht, dass ein Lauf stehen bleibt. |
-| Preise bei 2 Plätzen (mittlerer Verlust) | N = 6 / 12 / 18 / 24: Fensterregel 0,5 / 2,9 / 7,2 / 12,1 %; „nie warten“ 0,7 / 4,6 / 5,6 / 4,9 %; L = s 0,5 / 24,0 / 29,6 / 31,5 % (Parkfläche bis 4 / 10 / 16 / 22 Fahrzeuge); Bereitstellfläche 0,5 / 2,7 / 4,5 / 4,5 % (Fläche bis 3 / 6 / 10 / 15); Auflösen mit τ = 60 s 0,5 / 3,5 / 6,9 / 6,3 % (Notfläche bis 1 / 5 / 10 / 15). Fläche: größte Zahl gleichzeitig, alle Stationen zusammen. |
+| Preise bei 2 Plätzen (mittlerer Verlust) | N = 6 / 12 / 18 / 24: Fensterregel 0,5 / 2,9 / 7,2 / 12,1 %; „nie warten“ 0,7 / 4,6 / 5,6 / 4,9 %; L = s 0,5 / 24,0 / 29,6 / 31,5 % (Parkfläche bis 4 / 10 / 16 / 22 Fahrzeuge); Bereitstellfläche 0,5 / 2,7 / 4,5 / 4,5 % (Fläche bis 3 / 6 / 10 / 15); Auflösen mit τ = 60 s 0,5 / 3,5 / 6,9 / 6,3 % (Notfläche bis 1 / 5 / 10 / 15). Fläche: größte Zahl gleichzeitig, alle Stationen zusammen. Die Parkfläche bei L = s ist eine Spitze gegen Ende, wenn nur noch eine Brücke Container zu vergeben hat (dann N − s geparkt); solange alle drei vergeben, parken höchstens N − 3s, bei N ≤ 3s keine (N = 12, s = 2: 6 statt 10). |
 | Preise bei 1 Platz | N = 6 / 12 / 24: Fensterregel 5,4 / 23,2 / 35,8 %; „nie warten“ 17,2 / 22,6 / 19,2 %; L = s 41,5 / 55,4 / 59,8 % (Parkfläche bis 5 / 11 / 23); Bereitstellfläche 5,4 / 10,9 / 13,6 % (Fläche bis 3 / 8 / 19); Auflösen mit τ = 60 s 6,3 / 14,0 / 16,2 % (Notfläche bis 3 / 7 / 19). |
 | L = s gegen die Fensterregel (2 Plätze) | Bei N = 12, 18 und 24 hat die Fensterregel in jedem der 100 Auftragssätze mehr Durchsatz. |
 | Einzelne Läufe | Ein einzelner Lauf kann gegen den Ring ohne Grenze schneller sein: im Raster bis 6,4 %. Preise sind Mittel; die App zeigt die Spanne. |
@@ -289,11 +289,11 @@ Flächen. Wartegraph und Kern erklärt „Verklemmung I“.
 
 ## Einordnung und Literatur
 
-**Einordnung:** Mehrere Ideen dahinter sind bekannt. Bubble Flow Control (Puente u. a., 2001) hält in Paketnetzen durch eine Zulassungsregel stets einen Puffer im Ring frei. Dass zu früh Eingetroffene den Pufferplatz blockieren können, den der Nächste braucht, beschreibt RFC 626 (1974) für Rechnernetze. Verklemmungen fahrerloser Transportsysteme in Containerterminals behandeln etwa Lehmann u. a. (2006). Die obige Aussage in dieser Zusammensetzung fand eine begrenzte Literatursuche (November 2026) nicht; mehrere einschlägige Arbeiten lagen nicht im Volltext vor. Neuheit beanspruchen wir nicht. Zugesagt ist unter den genannten Annahmen nur, dass vom Startzustand dieser Demo aus kein Zustand mit offenen Containern ohne möglichen Schritt erreichbar ist, nicht, dass jeder Lauf endet.
+**Einordnung:** Mehrere Ideen dahinter sind bekannt. Bubble Flow Control (im Adaptive Bubble Router, Puente u. a., 2001) hält in Paketnetzen durch eine Zulassungsregel stets einen Puffer im Ring frei; nach Versaci (2013) geht der Ansatz auf Roscoe (1987) zurück. Dass zu früh Eingetroffene den Pufferplatz blockieren können, den der Nächste braucht, beschreibt RFC 626 (1974) für Rechnernetze. Die obige Aussage in dieser Zusammensetzung fand eine begrenzte Literatursuche (November 2026) nicht; mehrere einschlägige Arbeiten lagen nicht im Volltext vor. Neuheit beanspruchen wir nicht. Zugesagt ist unter den genannten Annahmen nur, dass vom Startzustand dieser Demo aus kein Zustand mit offenen Containern ohne möglichen Schritt erreichbar ist, nicht, dass jeder Lauf endet.
 
 * Puente u. a., „The Adaptive Bubble Router“, 2001 (Fassung der Universität Kantabrien, <https://www.ce.unican.es/pdf/BUBBLE-JPDC-2001.pdf>). Lesestufe: **Teile** (Einleitung, Abschnitt 2, Anfang von Abschnitt 3).
 * Kleinrock, Opderbeck, RFC 626, 1974 (<https://www.rfc-editor.org/rfc/rfc626.txt>). Lesestufe: **Volltext**. Der RFC behandelt vor allem eine mögliche Verklemmung durch die Reihenfolgebedingung.
-* Lehmann, Grunow, Günther, OR Spectrum 28(4), 631–657, 2006. Lesestufe: **nur Kurzfassung** (vom Abrufwerkzeug wiedergegeben).
+* Versaci, „OutFlank Routing: Increasing Throughput in Toroidal Interconnection Networks“, 2013 (<https://arxiv.org/abs/1310.7453>). Lesestufe: **Teile** (Stellen zur Blasenregel). Roscoe, 1987, ist nur nach Versaci zitiert.
 
 ## Lokal ausführen
 
@@ -317,7 +317,7 @@ pip install -r requirements-dev.txt
 pytest tests/ -v
 ```
 
-389 Tests. Gebaut mit Streamlit, Plotly, NumPy und fpdf2.
+390 Tests. Gebaut mit Streamlit, Plotly, NumPy und fpdf2.
 
 ---
 

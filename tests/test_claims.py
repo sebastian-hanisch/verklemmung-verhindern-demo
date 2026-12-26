@@ -13,6 +13,7 @@ import generate_precomputed
 import ring_kern as K
 import vkv_constants as C
 import vkv_evaluation as E
+import vkv_ring
 import vkv_gegenbeispiele as G
 import vkv_satz as SATZ
 import vkv_zustand as Z
@@ -301,6 +302,22 @@ def test_bei_den_schutzregeln_faellt_nie_eine_bruecke_zu(regel):
 
 
 # ---------------------------------------------------------------------- Testzahl und Dateien
+
+
+def test_parkflaeche_ist_eine_spitze_wenn_nur_noch_eine_bruecke_vergibt(monkeypatch):
+    groesste = {}
+    parke = vkv_ring.SchutzRing.parke
+
+    def gemerkt(ring, fahrzeug):
+        parke(ring, fahrzeug)
+        offen = len(ring.offene_bruecken())
+        groesste[offen] = max(groesste.get(offen, 0), len(ring.geparkt))
+
+    monkeypatch.setattr(vkv_ring.SchutzRing, "parke", gemerkt)
+    for seed in C.MESS_SEEDS[:20]:
+        E.rechne(E.Settings(regel="zulassung", n=12, s=2, tau=0, seed=seed))
+    assert (groesste[3], groesste[1]) == (6, 10)      # N - 3s und N - s
+    im_readme("(N = 12, s = 2: 6 statt 10)")
 
 
 def test_parkflaeche_von_l_gleich_s_bei_einem_platz():

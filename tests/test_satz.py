@@ -98,10 +98,11 @@ def test_herkunft_sagt_nur_was_stimmt():
 def test_einordnung():
     text = SATZ.einordnung()
     assert "Neuheit beanspruchen wir nicht" in text and "nicht, dass jeder Lauf endet" in text
-    for quelle in ("Puente", "RFC 626", "Lehmann"):
+    for quelle in ("Puente", "Versaci", "Roscoe", "RFC 626"):
         assert quelle in text and quelle in SATZ.literatur()
     assert "Yeh" not in text + SATZ.literatur()
-    assert all(stufe in SATZ.literatur() for stufe in ("**Teile**", "**Volltext**", "**nur Kurzfassung**"))
+    assert all(stufe in SATZ.literatur() for stufe in ("**Teile**", "**Volltext**"))
+    assert "Kurzfassung" not in SATZ.literatur()      # keine Quelle, von der nur die Kurzfassung gelesen wurde
 
 
 @pytest.mark.parametrize("regel", list(C.REGEL_NAMEN))
