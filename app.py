@@ -115,6 +115,19 @@ Weiter unten: der Abschnitt **❓ Lässt es sich ausschließen?**, die **🔬 Ex
 """
 )
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/verklemmungen-verhindern-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Fahrzeuge halten knappe Warteplätze besetzt und warten aufeinander. Eine **Schutzregel** legt fest, wer wann an eine Containerbrücke darf, etwa nur die nächsten Container der Ladefolge. So lässt sich ausschließen, dass gar nichts mehr geschehen kann, solange noch Arbeit offen ist. Das gilt nur unter genannten Voraussetzungen und heißt nicht, dass die Arbeit fertig wird: Fahrzeuge können auch endlos im Kreis fahren.
+
+Die Demo zeigt, was passiert, wenn man eine Voraussetzung oder einen Teil der Regel weglässt, was die Regeln an Durchsatz und Fläche kosten und wie es wirkt, erst einzugreifen, wenn es klemmt. Der Umschlaghof ist angenommen, an keinem Betrieb gemessen.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/verklemmungen-verhindern-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 with st.expander("So funktionieren die Schutzregeln", expanded=True):
     st.markdown(
         """
@@ -459,6 +472,25 @@ with st.expander("⚠️ Annahmen, Grenzen und bekannte Probleme"):
 st.markdown("---")
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/verklemmungen-verhindern-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind der Ring mit seinen Stationen und Warteplätzen, die Fahrzeuge und die Ladefolge je Brücke. Gesucht ist, was sich unter einer Regel für jede mögliche Reihenfolge der Schritte zusagen lässt. Die beiden Formeln sagen, wann ein Fahrzeug an die Brücke darf, und sind noch nicht die Begründung der Zusage.
+
+| Symbol | Bedeutung |
+|---|---|
+| $Z$ | Zahl der Spurzellen |
+| $N$ | Zahl der Fahrzeuge |
+| $s$ | Warteplätze je Station |
+| $h$ | Zahl der Container, die an einer Brücke schon übergeben sind |
+| $k$ | Containernummer eines Fahrzeugs, ab null gezählt |
+| $b$ | belegte Plätze der Brücke |
+| $m$ | Zahl der früheren Container, deren Fahrzeug noch fehlt |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/verklemmungen-verhindern-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown("**Lesehilfe.** Gegeben ist der Ring mit Z Zellen, N Fahrzeugen, s Warteplätzen je Station und der Ladefolge je Brücke; "
                 "gesucht ist, was sich unter einer Regel für alle Reihenfolgen der Schritte sagen lässt.")
     st.markdown(
