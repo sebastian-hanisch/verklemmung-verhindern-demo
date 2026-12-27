@@ -156,8 +156,8 @@ def einordnung():
 def literatur():
     """Quellen zum Einordnungsabsatz mit Lesestufe."""
     return "\n".join([
-        "* Puente u. a., „The Adaptive Bubble Router“, 2001 (Fassung der Universität Kantabrien, "
-        "<https://www.ce.unican.es/pdf/BUBBLE-JPDC-2001.pdf>). Lesestufe: **Teile** (Einleitung, Abschnitt 2, Anfang von Abschnitt 3).",
+        "* Puente u. a., „The Adaptive Bubble Router“, 2001 (Fassung der Universität Kantabrien, Kopie im Internet Archive: "
+        "<https://web.archive.org/web/20240419152410/https://www.ce.unican.es/pdf/BUBBLE-JPDC-2001.pdf>). Lesestufe: **Teile** (Einleitung, Abschnitt 2, Anfang von Abschnitt 3).",
         "* Kleinrock, Opderbeck, RFC 626, 1974 (<https://www.rfc-editor.org/rfc/rfc626.txt>). Lesestufe: **Volltext**. Der RFC behandelt "
         "vor allem eine mögliche Verklemmung durch die Reihenfolgebedingung.",
         "* Versaci, „OutFlank Routing: Increasing Throughput in Toroidal Interconnection Networks“, 2013 (<https://arxiv.org/abs/1310.7453>). "

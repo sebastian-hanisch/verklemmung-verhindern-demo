@@ -291,7 +291,7 @@ Flächen. Wartegraph und Kern erklärt „Verklemmung I“.
 
 **Einordnung:** Mehrere Ideen dahinter sind bekannt. Bubble Flow Control (im Adaptive Bubble Router, Puente u. a., 2001) hält in Paketnetzen durch eine Zulassungsregel stets einen Puffer im Ring frei; nach Versaci (2013) geht der Ansatz auf Roscoe (1987) zurück. Dass zu früh Eingetroffene den Pufferplatz blockieren können, den der Nächste braucht, beschreibt RFC 626 (1974) für Rechnernetze. Die obige Aussage in dieser Zusammensetzung fand eine begrenzte Literatursuche (November 2026) nicht; mehrere einschlägige Arbeiten lagen nicht im Volltext vor. Neuheit beanspruchen wir nicht. Zugesagt ist unter den genannten Annahmen nur, dass vom Startzustand dieser Demo aus kein Zustand mit offenen Containern ohne möglichen Schritt erreichbar ist, nicht, dass jeder Lauf endet.
 
-* Puente u. a., „The Adaptive Bubble Router“, 2001 (Fassung der Universität Kantabrien, <https://www.ce.unican.es/pdf/BUBBLE-JPDC-2001.pdf>). Lesestufe: **Teile** (Einleitung, Abschnitt 2, Anfang von Abschnitt 3).
+* Puente u. a., „The Adaptive Bubble Router“, 2001 (Fassung der Universität Kantabrien, Kopie im Internet Archive: <https://web.archive.org/web/20240419152410/https://www.ce.unican.es/pdf/BUBBLE-JPDC-2001.pdf>). Lesestufe: **Teile** (Einleitung, Abschnitt 2, Anfang von Abschnitt 3).
 * Kleinrock, Opderbeck, RFC 626, 1974 (<https://www.rfc-editor.org/rfc/rfc626.txt>). Lesestufe: **Volltext**. Der RFC behandelt vor allem eine mögliche Verklemmung durch die Reihenfolgebedingung.
 * Versaci, „OutFlank Routing: Increasing Throughput in Toroidal Interconnection Networks“, 2013 (<https://arxiv.org/abs/1310.7453>). Lesestufe: **Teile** (Stellen zur Blasenregel). Roscoe, 1987, ist nur nach Versaci zitiert.
 
